@@ -1,0 +1,37 @@
+CREATE DATABASE comercial;
+
+USE comercial;
+
+CREATE TABLE personas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    edad INT NOT NULL,
+    telefono VARCHAR(20),
+    correo VARCHAR(100),
+    direccion VARCHAR(200)
+);
+
+CREATE TABLE productos (
+	Cod_Producto INT auto_increment primary key,
+	Nom_Prod varchar(100) NOT NULL,
+	Desc_Producto varchar(150),
+	Can_Producto int NOT NULL,
+	Pre_Producto decimal(10, 2),
+	Est_Producto enum('Activo', 'Inactivo') default 'Activo'
+);
+
+INSERT INTO personas(nombre,edad,telefono,correo,direccion)
+VALUES
+('Juan Pérez',25,'98765432','juan@correo.com','Danlí, El Paraíso'),
+('María López',32,'99887766','maria@correo.com','Tegucigalpa'),
+('Carlos Martínez',28,'94561234','carlos@correo.com','Juticalpa'),
+('Ana Rodríguez',40,'92345678','ana@correo.com','Choluteca'),
+('José Hernández',21,'91234567','jose@correo.com','El Paraíso');
+
+INSERT INTO productos(Nom_Prod,Desc_Producto,Can_Producto,Pre_Producto) VALUES
+	('Celular','Tecnologia',5,2500),
+    ('Tablet','Tecnologia',2,5000);
+	
+
+SELECT * FROM Personas;
+SELECT * FROM Productos;

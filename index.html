@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Productos - Electron MySQL</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <div class="container mt-5">
+
+        <div id="mensaje"></div>
+
+        <div class="card shadow mb-4">
+
+            <div class="card-header bg-primary text-white text-center">
+                <h2>Gestión de Productos</h2>
+            </div>
+
+            <div class="card-body">
+
+                <h4 class="mb-3">Agregar Producto</h4>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Nombre: </label>
+                        <input type="text" id="nombre" class="form-control">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Descripción: </label>
+                        <input type="text" id="descripcion" class="form-control">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Cantidad: </label>
+                        <input type="number" id="cantidad" class="form-control">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Precio: </label>
+                        <input type="number" id="precio" class="form-control">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Estado: </label>
+
+                        <select id="estado" class="form-select">
+                            <option value="">Seleccione</option>
+                            <option value="Activo">Activo</option>
+                            <option value="Inactivo">Inactivo</option>
+                        </select>
+
+                    </div>
+                </div>
+
+                <button id="btnGuardar" class="btn btn-success">Guardar Producto</button>
+
+            </div>
+
+        </div>
+
+        <div class="card shadow">
+
+            <div class="card-header bg-primary text-white text-center">
+                <h2>Listado de Productos</h2>
+            </div>
+
+            <div class="card-body">
+
+                <button id="btnCargar" class="btn btn-primary mb-3">Cargar Productos</button>
+
+                <table class="table table-bordered table-hover table-striped">
+
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Código</th>
+                            <th>Nombre</th>
+                            <th>Descripción</th>
+                            <th>Cantidad</th>
+                            <th>Precio</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tablaProductos">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="renderer.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
